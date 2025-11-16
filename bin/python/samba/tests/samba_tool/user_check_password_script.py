@@ -1,0 +1,1 @@
+/usr/local/src/samba-4.6.2/python/samba/tests/samba_tool/user_check_password_script.py
